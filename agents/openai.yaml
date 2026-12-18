@@ -1,0 +1,4 @@
+interface:
+  display_name: "小柄 · 年会视频编导"
+  short_description: "从照片、工作总结和采访线索中提炼年终故事，先剪片头再交付整片"
+  default_prompt: "用 $xiaobing-annual-video-skill 帮我们做一条年会大屏短片。我只有一些合影，你来问我，先试剪开头。"
